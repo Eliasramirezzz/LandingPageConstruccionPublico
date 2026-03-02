@@ -45,7 +45,7 @@ Incluye integración multimedia, formulario de contacto y galería visual de tra
 
 * Vercel (deploy)
 
-*Cloudinary (almacenamiento de imágenes)
+* Cloudinary (almacenamiento de imágenes)
 
 * YouTube (contenido multimedia)
 
@@ -95,5 +95,34 @@ Configurar:
 * Template ID
 
 * Public Key
+
+
+# 🖼️ Configuración Cloudinary
+
+Las imágenes del sitio están gestionadas mediante Cloudinary.
+
+Reemplazar:
+
+* Cloud Name
+
+* Upload Preset
+
+según la cuenta del usuario.
+
+🌐 Deploy
+
+El proyecto está preparado para despliegue en:
+
+*  Vercel
+
+📱 Responsive
+
+Diseñado para:
+
+* Desktop
+
+* Tablet
+
+* Mobile
 
 Reemplazar los valores en el archivo correspondiente del formulario.
