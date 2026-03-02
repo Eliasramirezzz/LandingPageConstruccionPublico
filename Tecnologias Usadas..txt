@@ -1,0 +1,6 @@
+Tecnologias:
+* VSCode + Extensiones
+* React: TypeScrypt, JSX, HTML, Tailwind
+* Node.JS, Concurrently, Vite
+* Github, Vercel, Cloudinary, Youtube
+* EmailJS
