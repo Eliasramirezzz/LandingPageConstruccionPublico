@@ -4,12 +4,96 @@ Landing page desarrollada como solución web personalizada para una empresa fami
 
 El objetivo del proyecto es brindar presencia digital profesional mostrando:
 
-Obras realizadas
+* Obras realizadas
 
-Servicios ofrecidos
+* Servicios ofrecidos
 
-Proyectos destacados
+* Proyectos destacados
 
-Contacto directo con potenciales clientes
+* Contacto directo con potenciales clientes
 
 Incluye integración multimedia, formulario de contacto y galería visual de trabajos reales.
+
+
+# 🚀 Tecnologías Utilizadas
+
+🧰 Desarrollo
+
+* VSCode + Extensiones
+
+* React
+
+* TypeScript
+
+* JSX
+
+* HTML
+
+* TailwindCSS
+
+⚙️ Entorno y Herramientas
+
+* Node.js
+
+* Vite
+
+* Concurrently
+
+☁️ Servicios e Integraciones
+
+* GitHub
+
+* Vercel (deploy)
+
+*Cloudinary (almacenamiento de imágenes)
+
+* YouTube (contenido multimedia)
+
+* EmailJS (formulario de contacto)
+
+
+# 🏢 Rubro
+
+Empresa de construcción
+
+Servicios mostrados:
+
+*  Construcción general
+
+* Piscinas
+
+* Pintura
+
+* Remodelaciones
+
+* Obras personalizadas
+
+
+# ⚙️ Instalación Local
+
+Clonar el repositorio
+
+* git clone TU_REPO
+
+Instalar dependencias
+
+* npm install
+
+Ejecutar el proyecto
+
+*  npm run dev
+
+
+# ✉️ Configuración EmailJS
+
+Para que el formulario funcione correctamente:
+
+Configurar:
+
+* Service ID
+
+* Template ID
+
+* Public Key
+
+Reemplazar los valores en el archivo correspondiente del formulario.
